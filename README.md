@@ -53,7 +53,6 @@ O layout utiliza uma organização em painéis, cards, tabelas e formulários pa
 - HTML5
 - CSS3
 - PHP
-- JavaScript
 - MySQL
 - Figma
 - Visual Studio Code
